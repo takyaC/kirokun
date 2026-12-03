@@ -19,7 +19,7 @@ alternate_en: /en/privacy-policy/
 
 **Effective Date: July 13, 2026**
 
-**Last Updated: November 10, 2026**
+**Last Updated: December 4, 2026**
 
 This Privacy Policy explains how user information is handled in the Kirokun app (the “App”) and on the App’s promotional website (the “Website”).
 
@@ -85,17 +85,17 @@ Network information such as IP addresses may be processed when the App or Websit
 
 ---
 
-## 6. Consent and Stopping Usage Analytics
+## 6. Consent and Stopping Data Sharing
 
-In versions with consent prompts, the App explains the recipients, purpose and scope on the first launch in an eligible distribution environment. Aptabase usage collection starts only after you choose “Allow.” No usage data is sent while you have not answered or if you choose “Don’t allow.” Recording features remain available if you decline.
+In supported versions, the App explains the recipients, purposes and scope for undecided options in eligible distribution environments. Consent for usage analytics (Aptabase) and diagnostics (Firebase Crashlytics) is requested independently. Sharing for an option does not start when you have not answered or have declined. Recording features remain available without consent.
 
-An automatically enabled setting from an earlier version is not treated as consent to this explanation; collection remains stopped until you decide. An existing off setting is preserved without asking again.
+An automatically enabled setting in an earlier version is not treated as consent. Existing explicit Aptabase permission or refusal is preserved.
 
-In supported versions, turn off “Allow usage analytics” under Settings → App Info to stop new Aptabase usage collection from that device. Saving and viewing records remain available. If you turn it on again, collection conditions are checked on the next launch.
+You can change “Send usage analytics” and “Send crash reports” independently in iPhone Settings → Apps → Kirokun. On some iOS versions, select the App directly in Settings. Usage analytics applies only to App Store releases; crash reporting also applies to supported development releases.
 
-“Learn more” in Settings opens the explanation without changing permission. Turning collection on in Settings also presents the explanation and asks for consent.
+Changes take effect by the next launch. The App also applies usage opt-out when it returns to the foreground. Disabling automatic native SDK crash reporting may take effect on the next launch. Crash reports retained on the device during an earlier permitted session or in an earlier version may be sent after permission is granted. Turning a setting off does not guarantee deletion of data already sent or cancellation of transmissions already in progress. To request data deletion, contact us as described in Section 11.
 
-Turning collection off does not delete data already sent or guarantee cancellation of transmissions already in progress. Crashlytics operates independently for diagnostics and is not stopped by this setting. The setting also does not affect Website analytics.
+The App's privacy policy link provides access to this explanation. Earlier supported versions may have a usage analytics switch in the App's own settings. Website analytics remains independent of these App settings.
 
 ---
 
