@@ -88,9 +88,9 @@ Aptabase uses the IP address of connections from the App or Website to infer the
 
 ## 6. Consent and Stopping Data Sharing
 
-In iOS version 1.1.8, the App separately requests in-app permission for usage analytics (Aptabase) and crash reporting (Firebase Crashlytics) when an option is available and you have not yet made a choice.
+In iOS version 1.1.8, the App explains the recipients, purposes and scope of each option you have not yet decided on, in distribution environments where that option applies. Consent for usage analytics (Aptabase) and diagnostics (Firebase Crashlytics) is requested independently. Sharing for an option does not start when you have not answered or have declined. Recording features remain available without consent.
 
-In iOS versions that remove this launch prompt, the App does not ask for consent on first launch or when you reopen it. To give permission for the first time, turn on the relevant option in iPhone Settings as described below. Options you have not chosen are off by default. In either version, sharing for an option does not start without explicit permission, and recording features remain available without consent.
+In iOS versions that remove this launch prompt, the App does not ask for consent on first launch or when you reopen it. To opt in, turn on the relevant option in iPhone Settings as described below. Options you have not chosen are off by default. In either version, sharing for an option does not start without explicit permission, and recording features remain available without consent.
 
 An automatically enabled setting in an earlier version is not treated as consent. Explicit choices for usage analytics and crash reporting from earlier versions are preserved.
 
