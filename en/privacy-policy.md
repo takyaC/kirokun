@@ -90,6 +90,8 @@ Aptabase uses the IP address of connections from the App or Website to infer the
 
 In iOS version 1.1.8, the App explains the recipients, purposes and scope of each option you have not yet decided on, in distribution environments where that option applies. Consent for usage analytics (Aptabase) and diagnostics (Firebase Crashlytics) is requested independently. Sharing for an option does not start when you have not answered or have declined. Recording features remain available without consent.
 
+In iOS version 1.1.9, the App does not ask for consent at launch or when you reopen it. In eligible App Store releases, if you have not already made a choice about usage analytics (Aptabase), the App offers a single, optional opt-in immediately after your first record is saved successfully. If you decline or dismiss the prompt, your record remains saved and the App will not ask again. If you opt in, the App sends only usage events that happen after you agree. It does not go back and send that first record or earlier events. The prompt does not ask about crash reporting. To opt in to crash reporting, use iPhone Settings. Both options are off by default if no choice has been made, and you can record without granting either permission.
+
 An automatically enabled setting in an earlier version is not treated as consent. Existing explicit Aptabase permission or refusal is preserved.
 
 You can change “Send usage analytics” and “Send crash reports” independently in iPhone Settings → Apps → Kirokun. On some iOS versions, select the App directly in Settings. Usage analytics applies only to App Store releases. Crash reporting also applies to supported development releases.
