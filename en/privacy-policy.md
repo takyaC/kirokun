@@ -19,7 +19,7 @@ alternate_en: /en/privacy-policy/
 
 **Effective Date: July 13, 2026**
 
-**Last Updated: December 4, 2026**
+**Last Updated: December 21, 2026**
 
 This Privacy Policy explains how user information is handled in the Kirokun app (the “App”) and on the App’s promotional website (the “Website”).
 
@@ -40,9 +40,13 @@ These identifiers do not directly contain a name or email address, but may assoc
 
 ## 2. Handling of Record Contents
 
-We do not send activity names, titles, memos, comments, category or tag names, user-created template contents, entered text or numerical values, or health data values obtained from HealthKit as usage analytics events. We distinguish these contents from usage information such as record or set counts and whether a feature was used.
+The App’s usage analytics events exclude activity names, titles, memos, comments, category and tag names, user-created template contents, entered text and numbers, and measurements such as step counts and weight read from HealthKit. We distinguish these contents from usage information such as record or set counts and whether a feature was used.
 
 For error reporting, the App does not attach record databases, record contents or screenshots, and replaces error messages it handles with fixed categories and code locations. However, automatically generated iOS or library crash reports may contain exception classes and messages that the App cannot filter. We cannot completely rule out unexpected values appearing in those messages.
+
+HealthKit is optional. With your permission, the App reads steps, walking and running distance, weight, active energy burned and workouts on your device. It displays this information, suggests workouts and lets you link them to records. It does not write to Apple Health. To revoke read access, open your profile in the Health app and select Apps → Kirokun.
+
+When you link a workout to a record, the App stores the workout identifier on your device. The App excludes the table of links from backup exports. A record created from a workout still includes its title and date in the export, just like any other record.
 
 If you choose to share or export data, it is passed to the destination you select. This is separate from analytics and does not upload your record contents to analytics services.
 
@@ -66,11 +70,13 @@ We do not use this information for advertising or to identify people by their re
 
 ### App usage: Aptabase
 
-We use Aptabase to understand screen and feature usage, record creation and continued use, use of official templates, and whether HealthKit integration features are used. We do not send entered record values or health data values. Aptabase does not use cookies, device-specific identifiers or fingerprinting. See the [Aptabase Privacy Policy](https://aptabase.com/legal/privacy).
+We use Aptabase to understand screen and feature usage, record creation and continued use, use of official templates, and whether HealthKit integration features are used. Aptabase does not use cookies, device-specific identifiers or fingerprinting. See the [Aptabase Privacy Policy](https://aptabase.com/legal/privacy).
+
+In iOS version 1.1.9, if you allow usage analytics, the App may tell Aptabase that HealthKit integration is enabled, that it found a workout not yet linked to a record, or that you started or saved a record from a suggested workout. The fact that a workout was found comes from HealthKit.
 
 ### App diagnostics: Firebase Crashlytics
 
-We use this Google LLC service to detect crashes and certain handled errors and notify the developer. Alongside error categories and code locations, its SDK processes device and App information, installation identifiers and native crash information. Section 2 explains the limits of filtering automatically generated messages.
+In supported builds, if you explicitly allow crash reporting, we use this Google LLC service to detect crashes and certain handled errors and notify the developer. Alongside error categories and code locations, its SDK processes device and App information, installation identifiers and native crash information. Section 2 explains the limits of filtering automatically generated messages.
 
 See the [Google Privacy Policy](https://policies.google.com/privacy?hl=en) and [Privacy and Security in Firebase](https://firebase.google.com/support/privacy?hl=en). Information may be processed and stored on servers outside Japan.
 
@@ -84,11 +90,15 @@ The Website uses Aptabase to understand visits and improve its content. It proce
 
 Aptabase uses the IP address of connections from the App or Website to infer the approximate country and region, which it stores with usage data. It also uses the IP address and user agent to generate a pseudonymous identifier that changes daily for each app. Aptabase says it processes the original IP address and user agent in memory and does not store them. This analytics service does not collect precise GPS location.
 
+GitHub Pages hosts this Website. Separately from Aptabase, GitHub [logs and stores visitors’ IP addresses](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection) for security purposes.
+
 ---
 
 ## 6. Consent and Stopping Data Sharing
 
-In iOS version 1.1.8, the App explains the recipients, purposes and scope of each option you have not yet decided on, in distribution environments where that option applies. Consent for usage analytics (Aptabase) and diagnostics (Firebase Crashlytics) is requested independently. Sharing for an option does not start when you have not answered or have declined. Recording features remain available without consent.
+In iOS version 1.1.9, the App does not ask about analytics or crash reporting at launch or when you reopen it. In App Store releases that support usage analytics, if you have not already made a choice, the App asks once, immediately after your first successful save, whether to share usage data with Aptabase. If you decline or dismiss the prompt, your record stays saved and the App will not ask again. If you agree, the App sends only subsequent events. It does not send the first save event or replay earlier actions.
+
+This prompt does not ask about crash reporting. To opt in to crash reporting, use your device’s Settings. Both options are off by default, and you can record without enabling either.
 
 An automatically enabled setting in an earlier version is not treated as consent. Existing explicit Aptabase permission or refusal is preserved.
 
